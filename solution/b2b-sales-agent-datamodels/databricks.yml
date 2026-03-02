@@ -1,0 +1,106 @@
+# Databricks Asset Bundle - B2B Sales Agent Data Models
+# b2b-sales-agent-datamodels/databricks.yml
+
+bundle:
+  name: b2b-sales-agent-datamodels
+
+variables:
+  catalog:
+    description: Unity Catalog name
+    default: "b2b_wholesale_agent_dev"
+  schema:
+    description: Schema name
+    default: "retail"
+  warehouse_id:
+    description: SQL Warehouse ID for AI/BI & queries
+    default: "e08b77699967402e"
+  model_endpoint:
+    description: Model Serving endpoint name for Agent
+    default: "b2b-agent-dev"
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://adb-7405614136746993.13.azuredatabricks.net/
+
+  prod:
+    mode: production
+    workspace:
+      host: https://adb-7405614136746993.13.azuredatabricks.net/
+    permissions:
+      - level: CAN_VIEW
+        group_name: users
+
+resources:
+  jobs:
+    b2b_agent_bootstrap:
+      name: "b2b-agent-bootstrap-${bundle.target}"
+      description: "One-time bootstrap for B2B Sales Agent - creates schemas, UC tables, and loads initial mock/demo data"
+      max_concurrent_runs: 1
+      
+      # Use serverless compute
+      environments:
+        - environment_key: default
+          spec:
+            client: "1"
+            dependencies:
+              - "pyyaml"
+              - "pandas"
+              
+      tasks:
+        - task_key: create_schemas
+          notebook_task:
+            notebook_path: ./notebooks/00_bootstrap/01_create_schemas.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          environment_key: default
+        
+        - task_key: create_tables_gold
+          depends_on:
+            - task_key: create_schemas
+          notebook_task:
+            notebook_path: ./notebooks/00_bootstrap/02_create_gold_tables.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          environment_key: default
+          
+        - task_key: create_tables_control
+          depends_on:
+            - task_key: create_schemas
+          notebook_task:
+            notebook_path: ./notebooks/00_bootstrap/03_create_control_tables.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          environment_key: default
+
+        - task_key: load_mock_data
+          depends_on:
+            - task_key: create_tables_gold
+            - task_key: create_tables_control
+          notebook_task:
+            notebook_path: ./notebooks/00_bootstrap/04_load_mock_data.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          environment_key: default
+
+    b2b_agent_batch_ingest:
+      name: "b2b-agent-ingest-${bundle.target}"
+      description: "Scheduled batch ingestion for B2B Sales Agent telemetry"
+      schedule:
+        quartz_cron_expression: "0 0 * * * ?"
+        timezone_id: "UTC"
+      environments:
+        - environment_key: default
+          spec:
+            client: "1"
+      tasks:
+        - task_key: run_batch_ingest
+          notebook_task:
+            notebook_path: ./notebooks/01_ingestion/01_bronze_ingest.py
+          environment_key: default

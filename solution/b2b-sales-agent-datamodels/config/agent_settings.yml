@@ -1,0 +1,24 @@
+# b2b_wholesale_agent configuration settings
+
+agent:
+  name: "B2B Wholesale Sales Representative"
+  version: "1.0.0"
+  model: 
+    endpoint: "databricks-meta-llama-3-1-70b-instruct"
+    temperature: 0.1
+    max_tokens: 1500
+
+database:
+  default_catalog: "b2b_wholesale_agent_dev"
+  default_schema: "retail"
+
+personas:
+  aggressive:
+    description: "Highly aggressive, quota-driven manager. Pushest for highest margins, creates urgency."
+  consultative:
+    description: "Patient, relationship-driven manager. Focuses on long-term lifetime value over single-deal margin."
+
+features:
+  enable_erp_writeback: false # Keep false to enforce HITL (Human in the Loop)
+  enable_ab_testing: true
+  enable_anomaly_triggers: true

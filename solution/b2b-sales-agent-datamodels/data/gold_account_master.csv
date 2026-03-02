@@ -1,0 +1,101 @@
+account_id,account_name,segment,industry_vertical,sla_level,credit_limit_remaining,payment_terms,account_health_score,onboarding_date
+ACC-SMB-001,Valley Bistro 44,T3-Retail,Office Supplies,Premium,17208.77,Net 60,56,2023-01-31
+ACC-SMB-002,Summit Bistro 4,T3-Automotive,Auto Parts,Standard,20802.12,Net 30,79,2024-01-03
+ACC-SMB-003,City Mart 91,T3-Hospitality,Food & Beverage,Standard,24525.18,Net 30,50,2023-09-09
+ACC-SMB-004,Westside Cafe 23,T3-Retail,Office Supplies,Standard,3058.91,Net 30,58,2023-08-28
+ACC-SMB-005,Valley Garage 26,T3-Retail,Office Supplies,Premium,18199.67,Net 60,81,2023-10-24
+ACC-SMB-006,Apex Wholesale 16,T3-Automotive,Auto Parts,Standard,19137.66,Net 45,56,2023-01-26
+ACC-SMB-007,Valley Wholesale 59,T3-Automotive,Auto Parts,Premium,3350.05,CIA,99,2023-10-16
+ACC-SMB-008,Valley Supplies 33,T3-Hospitality,Food & Beverage,Standard,14628.55,CIA,40,2023-08-02
+ACC-SMB-009,Joe's Diner 4,T3-Retail,Office Supplies,Premium,15053.99,Net 45,45,2023-04-18
+ACC-SMB-010,Apex Supplies 51,T3-Automotive,Auto Parts,Premium,8550.36,Net 45,90,2024-05-26
+ACC-SMB-011,Westside Diner 81,T3-Hospitality,Food & Beverage,Standard,20049.4,Net 30,44,2023-06-10
+ACC-SMB-012,Metro Supplies 96,T3-Retail,Office Supplies,Premium,12100.94,CIA,58,2023-10-17
+ACC-SMB-013,Joe's Wholesale 86,T3-Retail,Office Supplies,Premium,10530.85,Net 60,89,2023-09-08
+ACC-SMB-014,Summit Supplies 71,T3-Hospitality,Food & Beverage,Standard,23690.24,Net 60,87,2024-07-07
+ACC-SMB-015,Valley Auto 37,T3-Hospitality,Food & Beverage,Standard,11286.21,CIA,90,2023-02-25
+ACC-SMB-016,Valley Cafe 88,T3-Hospitality,Food & Beverage,Premium,7172.87,Net 60,70,2022-03-31
+ACC-SMB-017,Eastside Wholesale 1,T3-Retail,Office Supplies,Premium,24360.2,Net 60,74,2023-02-23
+ACC-SMB-018,Eastside Market 84,T3-Retail,Office Supplies,Standard,3338.42,Net 60,48,2023-05-16
+ACC-SMB-019,Eastside Diner 29,T3-Retail,Office Supplies,Premium,15741.54,CIA,70,2023-02-14
+ACC-SMB-020,City Mart 32,T3-Retail,Office Supplies,Premium,21808.74,Net 30,59,2023-10-17
+ACC-SMB-021,Summit Auto 4,T3-Automotive,Auto Parts,Premium,15832.42,Net 30,51,2022-09-15
+ACC-SMB-022,Westside Supplies 51,T3-Retail,Office Supplies,Standard,12124.26,Net 45,68,2022-10-21
+ACC-SMB-023,City Diner 2,T3-Retail,Office Supplies,Standard,2570.92,Net 60,99,2022-04-06
+ACC-SMB-024,Joe's Mart 91,T3-Automotive,Auto Parts,Standard,23007.99,CIA,85,2023-05-08
+ACC-SMB-025,Summit Bistro 86,T3-Retail,Office Supplies,Premium,22086.87,Net 45,60,2024-06-24
+ACC-SMB-026,Metro Supplies 62,T3-Hospitality,Food & Beverage,Premium,21139.77,Net 30,82,2022-05-30
+ACC-SMB-027,Westside Diner 10,T3-Retail,Office Supplies,Premium,16480.44,Net 60,65,2022-11-25
+ACC-SMB-028,City Auto 84,T3-Hospitality,Food & Beverage,Premium,20281.91,Net 60,89,2022-08-24
+ACC-SMB-029,Valley Garage 63,T3-Automotive,Auto Parts,Premium,13659.06,Net 60,92,2023-02-28
+ACC-SMB-030,Prime Market 73,T3-Hospitality,Food & Beverage,Premium,3563.32,Net 45,62,2023-03-11
+ACC-SMB-031,Summit Cafe 77,T3-Automotive,Auto Parts,Standard,12672.29,Net 60,54,2022-05-03
+ACC-SMB-032,Joe's Diner 30,T3-Hospitality,Food & Beverage,Standard,15359.36,Net 60,98,2024-05-20
+ACC-SMB-033,Joe's Mart 17,T3-Hospitality,Food & Beverage,Premium,18106.94,CIA,84,2024-04-20
+ACC-SMB-034,Metro Cafe 89,T3-Automotive,Auto Parts,Premium,14715.87,Net 60,63,2024-03-16
+ACC-SMB-035,Summit Bistro 28,T3-Retail,Office Supplies,Premium,9432.85,Net 30,59,2023-05-10
+ACC-SMB-036,Joe's Garage 91,T3-Retail,Office Supplies,Standard,18982.57,Net 45,53,2022-07-20
+ACC-SMB-037,Metro Mart 84,T3-Retail,Office Supplies,Standard,8969.44,Net 45,66,2023-03-03
+ACC-SMB-038,City Bistro 70,T3-Hospitality,Food & Beverage,Standard,19661.83,Net 45,76,2022-11-03
+ACC-SMB-039,Summit Cafe 15,T3-Retail,Office Supplies,Premium,8193.69,Net 60,59,2024-06-13
+ACC-SMB-040,Metro Supplies 56,T3-Automotive,Auto Parts,Premium,7947.62,CIA,63,2022-10-19
+ACC-SMB-041,Westside Mart 25,T3-Retail,Office Supplies,Premium,23201.18,Net 45,88,2022-04-02
+ACC-SMB-042,Eastside Auto 77,T3-Hospitality,Food & Beverage,Standard,17395.08,Net 45,52,2022-10-11
+ACC-SMB-043,Summit Mart 48,T3-Automotive,Auto Parts,Premium,9578.66,Net 60,43,2023-04-08
+ACC-SMB-044,Metro Office 38,T3-Automotive,Auto Parts,Standard,18240.41,Net 30,42,2024-09-10
+ACC-SMB-045,Metro Diner 65,T3-Retail,Office Supplies,Standard,8149.85,CIA,78,2022-06-13
+ACC-SMB-046,Westside Wholesale 38,T3-Hospitality,Food & Beverage,Premium,6548.21,Net 30,63,2023-09-24
+ACC-SMB-047,Joe's Garage 6,T3-Automotive,Auto Parts,Premium,3348.74,Net 60,44,2024-07-02
+ACC-SMB-048,Eastside Supplies 97,T3-Hospitality,Food & Beverage,Premium,24414.17,Net 30,80,2022-05-26
+ACC-SMB-049,Summit Market 41,T3-Hospitality,Food & Beverage,Premium,21155.67,Net 45,70,2023-08-29
+ACC-SMB-050,Westside Wholesale 58,T3-Retail,Office Supplies,Premium,20641.39,CIA,45,2023-04-17
+ACC-SMB-051,City Wholesale 83,T3-Retail,Office Supplies,Premium,23186.75,Net 60,89,2022-05-03
+ACC-SMB-052,Central Bistro 89,T3-Retail,Office Supplies,Premium,17790.23,Net 45,42,2022-05-14
+ACC-SMB-053,City Cafe 18,T3-Hospitality,Food & Beverage,Standard,6024.79,Net 30,78,2023-05-29
+ACC-SMB-054,City Cafe 81,T3-Hospitality,Food & Beverage,Standard,18716.32,Net 30,80,2023-09-24
+ACC-SMB-055,Summit Supplies 33,T3-Retail,Office Supplies,Premium,16611.56,CIA,40,2022-01-23
+ACC-SMB-056,Westside Diner 14,T3-Hospitality,Food & Beverage,Standard,1725.83,Net 45,61,2023-07-29
+ACC-SMB-057,Valley Market 87,T3-Automotive,Auto Parts,Premium,14795.22,Net 60,89,2023-05-26
+ACC-SMB-058,Westside Bistro 56,T3-Hospitality,Food & Beverage,Premium,7863.68,Net 30,40,2024-05-03
+ACC-SMB-059,Prime Market 94,T3-Automotive,Auto Parts,Standard,23366.77,Net 30,73,2024-05-13
+ACC-SMB-060,Apex Mart 4,T3-Retail,Office Supplies,Premium,17701.67,Net 45,41,2023-11-09
+ACC-SMB-061,Eastside Market 60,T3-Retail,Office Supplies,Standard,21171.22,Net 60,76,2023-03-19
+ACC-SMB-062,Valley Auto 52,T3-Retail,Office Supplies,Standard,1230.75,Net 30,81,2024-04-09
+ACC-SMB-063,Metro Garage 94,T3-Automotive,Auto Parts,Premium,12148.35,Net 30,47,2022-08-09
+ACC-SMB-064,Valley Cafe 44,T3-Automotive,Auto Parts,Standard,23715.13,CIA,57,2022-02-25
+ACC-SMB-065,Eastside Auto 81,T3-Automotive,Auto Parts,Premium,17423.2,Net 45,43,2023-09-13
+ACC-SMB-066,Central Supplies 7,T3-Hospitality,Food & Beverage,Standard,10927.72,Net 45,99,2023-05-02
+ACC-SMB-067,Westside Market 99,T3-Automotive,Auto Parts,Standard,6585.18,Net 60,41,2022-10-12
+ACC-SMB-068,Prime Market 5,T3-Hospitality,Food & Beverage,Premium,17792.05,Net 30,45,2024-02-06
+ACC-SMB-069,Westside Auto 95,T3-Hospitality,Food & Beverage,Premium,5620.43,Net 60,50,2023-10-13
+ACC-SMB-070,Westside Mart 31,T3-Hospitality,Food & Beverage,Premium,14609.92,Net 30,55,2022-04-25
+ACC-SMB-071,Apex Garage 54,T3-Hospitality,Food & Beverage,Premium,15143.79,Net 45,69,2022-08-12
+ACC-SMB-072,Apex Office 55,T3-Retail,Office Supplies,Premium,5327.5,Net 45,48,2023-08-18
+ACC-SMB-073,Central Auto 23,T3-Retail,Office Supplies,Premium,12999.03,Net 60,84,2024-08-08
+ACC-SMB-074,Westside Wholesale 51,T3-Hospitality,Food & Beverage,Premium,9422.85,Net 30,97,2023-05-07
+ACC-SMB-075,Eastside Garage 35,T3-Automotive,Auto Parts,Premium,16424.45,CIA,51,2023-01-30
+ACC-SMB-076,Valley Mart 80,T3-Automotive,Auto Parts,Premium,6770.04,Net 60,59,2024-08-09
+ACC-SMB-077,City Diner 66,T3-Automotive,Auto Parts,Standard,7975.16,Net 60,69,2022-08-01
+ACC-SMB-078,Central Wholesale 94,T3-Retail,Office Supplies,Premium,22688.81,Net 60,63,2023-07-31
+ACC-SMB-079,Central Garage 30,T3-Automotive,Auto Parts,Premium,10199.07,CIA,58,2023-08-22
+ACC-SMB-080,Eastside Diner 24,T3-Hospitality,Food & Beverage,Standard,10429.45,CIA,80,2022-02-24
+ACC-SMB-081,Summit Auto 89,T3-Retail,Office Supplies,Standard,9928.85,Net 45,64,2023-09-14
+ACC-SMB-082,Apex Supplies 46,T3-Retail,Office Supplies,Premium,11610.12,Net 45,71,2022-02-04
+ACC-SMB-083,Apex Bistro 61,T3-Hospitality,Food & Beverage,Standard,9534.3,Net 30,49,2022-05-05
+ACC-SMB-084,Westside Garage 52,T3-Automotive,Auto Parts,Standard,1552.4,Net 45,81,2023-08-31
+ACC-SMB-085,Joe's Garage 4,T3-Retail,Office Supplies,Standard,12347.84,Net 45,62,2022-07-27
+ACC-SMB-086,Metro Auto 51,T3-Automotive,Auto Parts,Premium,2331.13,Net 60,66,2024-06-17
+ACC-SMB-087,Joe's Supplies 77,T3-Hospitality,Food & Beverage,Standard,13719.09,CIA,76,2023-07-21
+ACC-SMB-088,Valley Wholesale 58,T3-Retail,Office Supplies,Premium,23220.65,Net 60,91,2024-07-13
+ACC-SMB-089,Apex Bistro 3,T3-Automotive,Auto Parts,Standard,3804.65,Net 30,53,2024-01-30
+ACC-SMB-090,Joe's Market 82,T3-Retail,Office Supplies,Premium,16138.42,Net 60,44,2024-03-28
+ACC-SMB-091,Joe's Office 19,T3-Retail,Office Supplies,Premium,14415.37,Net 45,55,2023-02-05
+ACC-SMB-092,Westside Office 20,T3-Hospitality,Food & Beverage,Standard,5615.9,CIA,59,2023-08-24
+ACC-SMB-093,Joe's Diner 97,T3-Retail,Office Supplies,Standard,4176.85,CIA,49,2023-10-02
+ACC-SMB-094,Westside Wholesale 22,T3-Retail,Office Supplies,Standard,12064.05,Net 60,44,2022-10-08
+ACC-SMB-095,Valley Diner 67,T3-Automotive,Auto Parts,Premium,17185.62,CIA,62,2024-07-19
+ACC-SMB-096,Westside Mart 6,T3-Hospitality,Food & Beverage,Premium,11636.73,Net 45,72,2023-09-22
+ACC-SMB-097,Apex Garage 88,T3-Automotive,Auto Parts,Premium,2890.82,CIA,62,2023-01-31
+ACC-SMB-098,City Wholesale 38,T3-Retail,Office Supplies,Standard,1002.46,Net 45,81,2023-03-30
+ACC-SMB-099,Metro Auto 96,T3-Retail,Office Supplies,Standard,5222.74,Net 60,88,2024-01-27
+ACC-SMB-100,Joe's Market 48,T3-Retail,Office Supplies,Standard,13187.94,Net 60,50,2022-03-07

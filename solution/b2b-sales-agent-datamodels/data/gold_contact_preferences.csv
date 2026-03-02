@@ -1,0 +1,101 @@
+contact_id,account_id,primary_contact_name,role,channel_preference,opt_out_flag,best_time_to_contact
+CON-001,ACC-SMB-001,Contact_1,Purchasing Manager,Email,false,Tuesdays
+CON-002,ACC-SMB-002,Contact_2,Owner,Email,false,Evenings
+CON-003,ACC-SMB-003,Contact_3,Store Manager,WhatsApp,false,Afternoons
+CON-004,ACC-SMB-004,Contact_4,Purchasing Manager,Email,false,Afternoons
+CON-005,ACC-SMB-005,Contact_5,Store Manager,Email,false,Afternoons
+CON-006,ACC-SMB-006,Contact_6,Store Manager,Email,false,Tuesdays
+CON-007,ACC-SMB-007,Contact_7,Purchasing Manager,WhatsApp,false,Tuesdays
+CON-008,ACC-SMB-008,Contact_8,Procurement,SMS,false,Afternoons
+CON-009,ACC-SMB-009,Contact_9,Procurement,SMS,false,Mornings
+CON-010,ACC-SMB-010,Contact_10,Procurement,SMS,false,Afternoons
+CON-011,ACC-SMB-011,Contact_11,Owner,SMS,false,Afternoons
+CON-012,ACC-SMB-012,Contact_12,Owner,SMS,false,Mornings
+CON-013,ACC-SMB-013,Contact_13,Procurement,Portal,false,Tuesdays
+CON-014,ACC-SMB-014,Contact_14,Store Manager,WhatsApp,false,Mornings
+CON-015,ACC-SMB-015,Contact_15,Purchasing Manager,Portal,false,Evenings
+CON-016,ACC-SMB-016,Contact_16,Procurement,Portal,false,Mornings
+CON-017,ACC-SMB-017,Contact_17,Owner,WhatsApp,false,Tuesdays
+CON-018,ACC-SMB-018,Contact_18,Store Manager,Email,false,Mornings
+CON-019,ACC-SMB-019,Contact_19,Purchasing Manager,WhatsApp,false,Afternoons
+CON-020,ACC-SMB-020,Contact_20,Store Manager,WhatsApp,false,Tuesdays
+CON-021,ACC-SMB-021,Contact_21,Store Manager,Portal,false,Evenings
+CON-022,ACC-SMB-022,Contact_22,Owner,SMS,false,Mornings
+CON-023,ACC-SMB-023,Contact_23,Owner,Email,false,Mornings
+CON-024,ACC-SMB-024,Contact_24,Purchasing Manager,WhatsApp,false,Evenings
+CON-025,ACC-SMB-025,Contact_25,Store Manager,SMS,false,Evenings
+CON-026,ACC-SMB-026,Contact_26,Store Manager,Portal,false,Evenings
+CON-027,ACC-SMB-027,Contact_27,Purchasing Manager,Portal,false,Evenings
+CON-028,ACC-SMB-028,Contact_28,Owner,Portal,false,Tuesdays
+CON-029,ACC-SMB-029,Contact_29,Store Manager,SMS,false,Mornings
+CON-030,ACC-SMB-030,Contact_30,Purchasing Manager,WhatsApp,false,Evenings
+CON-031,ACC-SMB-031,Contact_31,Owner,SMS,false,Mornings
+CON-032,ACC-SMB-032,Contact_32,Owner,WhatsApp,false,Tuesdays
+CON-033,ACC-SMB-033,Contact_33,Store Manager,Portal,false,Afternoons
+CON-034,ACC-SMB-034,Contact_34,Store Manager,Portal,false,Mornings
+CON-035,ACC-SMB-035,Contact_35,Purchasing Manager,Email,false,Tuesdays
+CON-036,ACC-SMB-036,Contact_36,Store Manager,Portal,false,Afternoons
+CON-037,ACC-SMB-037,Contact_37,Procurement,Email,false,Afternoons
+CON-038,ACC-SMB-038,Contact_38,Store Manager,Portal,false,Afternoons
+CON-039,ACC-SMB-039,Contact_39,Store Manager,Email,false,Mornings
+CON-040,ACC-SMB-040,Contact_40,Procurement,SMS,false,Afternoons
+CON-041,ACC-SMB-041,Contact_41,Purchasing Manager,Portal,false,Afternoons
+CON-042,ACC-SMB-042,Contact_42,Store Manager,Email,false,Evenings
+CON-043,ACC-SMB-043,Contact_43,Owner,Email,false,Tuesdays
+CON-044,ACC-SMB-044,Contact_44,Procurement,Email,false,Evenings
+CON-045,ACC-SMB-045,Contact_45,Procurement,SMS,false,Afternoons
+CON-046,ACC-SMB-046,Contact_46,Purchasing Manager,SMS,false,Tuesdays
+CON-047,ACC-SMB-047,Contact_47,Purchasing Manager,SMS,false,Evenings
+CON-048,ACC-SMB-048,Contact_48,Purchasing Manager,Portal,false,Evenings
+CON-049,ACC-SMB-049,Contact_49,Procurement,SMS,false,Mornings
+CON-050,ACC-SMB-050,Contact_50,Store Manager,Portal,false,Tuesdays
+CON-051,ACC-SMB-051,Contact_51,Purchasing Manager,WhatsApp,false,Afternoons
+CON-052,ACC-SMB-052,Contact_52,Procurement,Portal,false,Tuesdays
+CON-053,ACC-SMB-053,Contact_53,Procurement,SMS,false,Mornings
+CON-054,ACC-SMB-054,Contact_54,Procurement,Email,false,Afternoons
+CON-055,ACC-SMB-055,Contact_55,Purchasing Manager,Portal,false,Afternoons
+CON-056,ACC-SMB-056,Contact_56,Purchasing Manager,SMS,false,Tuesdays
+CON-057,ACC-SMB-057,Contact_57,Owner,WhatsApp,false,Mornings
+CON-058,ACC-SMB-058,Contact_58,Purchasing Manager,Email,false,Mornings
+CON-059,ACC-SMB-059,Contact_59,Owner,Portal,false,Mornings
+CON-060,ACC-SMB-060,Contact_60,Store Manager,WhatsApp,false,Afternoons
+CON-061,ACC-SMB-061,Contact_61,Owner,WhatsApp,false,Tuesdays
+CON-062,ACC-SMB-062,Contact_62,Purchasing Manager,WhatsApp,false,Mornings
+CON-063,ACC-SMB-063,Contact_63,Owner,SMS,false,Evenings
+CON-064,ACC-SMB-064,Contact_64,Owner,SMS,false,Tuesdays
+CON-065,ACC-SMB-065,Contact_65,Store Manager,SMS,false,Afternoons
+CON-066,ACC-SMB-066,Contact_66,Owner,Portal,false,Afternoons
+CON-067,ACC-SMB-067,Contact_67,Purchasing Manager,WhatsApp,false,Evenings
+CON-068,ACC-SMB-068,Contact_68,Store Manager,WhatsApp,false,Afternoons
+CON-069,ACC-SMB-069,Contact_69,Store Manager,WhatsApp,false,Evenings
+CON-070,ACC-SMB-070,Contact_70,Procurement,Portal,false,Evenings
+CON-071,ACC-SMB-071,Contact_71,Purchasing Manager,WhatsApp,false,Mornings
+CON-072,ACC-SMB-072,Contact_72,Owner,WhatsApp,false,Afternoons
+CON-073,ACC-SMB-073,Contact_73,Owner,Email,false,Mornings
+CON-074,ACC-SMB-074,Contact_74,Owner,Email,false,Tuesdays
+CON-075,ACC-SMB-075,Contact_75,Owner,Email,false,Afternoons
+CON-076,ACC-SMB-076,Contact_76,Procurement,Email,false,Afternoons
+CON-077,ACC-SMB-077,Contact_77,Purchasing Manager,WhatsApp,false,Tuesdays
+CON-078,ACC-SMB-078,Contact_78,Owner,WhatsApp,false,Evenings
+CON-079,ACC-SMB-079,Contact_79,Store Manager,Email,false,Tuesdays
+CON-080,ACC-SMB-080,Contact_80,Store Manager,SMS,false,Afternoons
+CON-081,ACC-SMB-081,Contact_81,Purchasing Manager,Portal,false,Tuesdays
+CON-082,ACC-SMB-082,Contact_82,Procurement,Email,false,Evenings
+CON-083,ACC-SMB-083,Contact_83,Purchasing Manager,Email,false,Mornings
+CON-084,ACC-SMB-084,Contact_84,Procurement,WhatsApp,false,Evenings
+CON-085,ACC-SMB-085,Contact_85,Store Manager,Portal,false,Evenings
+CON-086,ACC-SMB-086,Contact_86,Procurement,Portal,false,Afternoons
+CON-087,ACC-SMB-087,Contact_87,Purchasing Manager,SMS,false,Afternoons
+CON-088,ACC-SMB-088,Contact_88,Owner,SMS,false,Evenings
+CON-089,ACC-SMB-089,Contact_89,Owner,Email,false,Afternoons
+CON-090,ACC-SMB-090,Contact_90,Procurement,Portal,false,Mornings
+CON-091,ACC-SMB-091,Contact_91,Store Manager,Email,false,Tuesdays
+CON-092,ACC-SMB-092,Contact_92,Purchasing Manager,Portal,false,Afternoons
+CON-093,ACC-SMB-093,Contact_93,Procurement,Email,false,Afternoons
+CON-094,ACC-SMB-094,Contact_94,Procurement,Portal,false,Afternoons
+CON-095,ACC-SMB-095,Contact_95,Procurement,WhatsApp,false,Afternoons
+CON-096,ACC-SMB-096,Contact_96,Purchasing Manager,Portal,false,Afternoons
+CON-097,ACC-SMB-097,Contact_97,Store Manager,WhatsApp,false,Evenings
+CON-098,ACC-SMB-098,Contact_98,Owner,WhatsApp,false,Tuesdays
+CON-099,ACC-SMB-099,Contact_99,Owner,Portal,false,Afternoons
+CON-100,ACC-SMB-100,Contact_100,Owner,Email,false,Afternoons
